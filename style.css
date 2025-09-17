@@ -1,0 +1,157 @@
+html, body {
+    max-width: 100vw;
+    min-height: 100vh;
+
+    width: 100%;
+}
+
+body {
+    background-color: rgb(61, 0, 56);
+    color: rgb(255, 255, 255);
+
+    font-family: 'Winky Sans';
+    font-weight: 700;
+
+    --icon-color: rgb(255, 255, 255);
+    --text-color: rgb(0, 0, 0);
+}
+
+button, input, select {
+    background-color: rgb(48, 48, 48);
+    color: rgb(255, 255, 255);
+    
+    font-family: 'Winky Sans';
+    border-radius: 8px 8px 8px 8px;
+    border-style: solid;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    border-color: rgb(255, 117, 209);
+    transition: border-color 0.1s linear;
+    padding: 4px;
+}
+
+input[type=text] {
+    cursor: text;
+}
+
+button:disabled, input:disabled {
+    border-color: rgb(255, 32, 32);
+    cursor: not-allowed;
+}
+
+large {
+    font-size: 32px;
+}
+
+medium {
+    font-size: 24px;
+
+}
+
+small {
+    font-size: 20px;
+}
+
+a {
+    display: block;
+    color: inherit;
+    max-width: fit-content;
+}
+
+.label {
+    background-color: rgba(0,0,0, 0.35);
+    padding: 8px;
+    width: fit-content;
+    
+    border-radius: 12px 12px 12px 12px;
+}
+
+.footer {
+    margin: auto;
+}
+
+#creditdiv {
+    display: flex;
+
+    gap: 4px;
+    margin: auto;
+}
+
+div {
+    margin: auto;
+    align-items: center;
+    align-content: center;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+    
+    background-color: rgba(0,0,0, 0.35);
+    border-radius: 12px 12px 12px 12px;
+    padding: 10px;
+    width: min-content;
+    
+    margin: auto;
+}
+
+#command {
+    background-color: rgba(0,0,0, 0.35);
+
+    border-style: solid;
+    border-color: rgb(255, 117, 209);
+    border-radius: 8px 8px 8px 8px;
+    border-width: 2px;
+
+    color: rgb(255, 255, 255);
+
+    resize: none;
+    width: 100%;
+}
+
+#inputdiv {
+    background-color: rgba(0, 0, 0, 0.0);
+    max-width: 500px;
+    width: 70vw;
+}
+
+#content {   
+    background-color: rgba(0,0,0, 0.0);
+}
+
+#fish-viewer {
+    max-width: 960px;
+    max-height: 500px;
+    width: 70vw;
+    height: 50vh;
+
+    border: 2px;
+
+    border-style: solid;
+    border-color: rgb(255, 117, 209);
+    border-radius: 8px 8px 8px 8px;
+    border-width: 2px;
+
+    overflow: hidden;
+
+    background-image: url("assets/background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#controls {
+    flex-direction: row;
+    background-color: rgba(0,0,0, 0.0);
+}
+
+#reset {
+    display: block;
+    /* position: fixed; */
+}
+
+canvas {
+    /* filter: hue-rotate(-3deg) brightness(1.35) saturate(2.18); */
+}
