@@ -119,7 +119,7 @@ FishVariant.entries = [
 Object.freeze(FishVariant);
 
 var fishVariant = FishVariant.SNOOPER;
-var baseColor = FishColor.BLACK;
+var baseColor = FishColor.GRAY;
 var patternColor = FishColor.RED;
 
 const fishViewerDiv = document.getElementById("fish-viewer");
