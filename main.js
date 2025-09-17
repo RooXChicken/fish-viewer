@@ -290,8 +290,6 @@ FishPattern.entries.forEach((pattern) => {
             loadedPatternCount++;
             checkLoadFinished();
 
-            console.log(`loaded ${type.id} ${pattern.id}`);
-
         }, undefined, loadError);
     });
 });
